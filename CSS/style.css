@@ -1,0 +1,603 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.clear {
+  clear: both;
+}
+.Container {
+  width: 90%;
+  margin: auto;
+}
+.Hero_Section .Hero_Caption {
+  width: 49%;
+  float: left;
+  padding: 80px 40px 0;
+}
+.Hero_Section .Hero_Caption h1 {
+  margin-bottom: 24px;
+  font-size: 60px;
+  font-weight: 700;
+  color: oklch(21% 0.034 264.665);
+}
+.Hero_Section .Hero_Caption p {
+  margin-bottom: 32px;
+  font-size: 20px;
+  line-height: 1.5;
+  color: oklch(0.45 0.03 255.71);
+}
+.Hero_Section .Hero_Image {
+  width: 51%;
+  float: left;
+  padding: 130px 110px;
+}
+.Hero_Section .Hero_Image img {
+  width: 100%;
+  border-radius: 20px;
+}
+.Hero_Section .Hero_Caption .start {
+  background-color: oklch(21% 0.034 264.665);
+  padding: 20px 32px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  margin-right: 16px;
+}
+.Hero_Section .Hero_Caption .learn {
+  background-color: transparent;
+  padding: 20px 32px;
+  border: 2px solid oklch(87.2% 0.01 258.338);
+  border-radius: 10px;
+  color: oklch(0.45 0.03 255.71);
+  font-size: 18px;
+  font-weight: 500;
+  margin-right: 16px;
+}
+.Why_Section .Heading {
+  text-align: center;
+}
+.Why_Section .Heading h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: oklch(21% 0.034 264.665);
+}
+.Why_Section .Heading p {
+  font-size: 20px;
+  color: oklch(0.45 0.03 255.71);
+  margin: 0 192px;
+}
+.Why_Cont {
+  margin-bottom: 64px;
+}
+.Services .Cards {
+  width: 33.33%;
+  float: left;
+  padding: 0 20px;
+}
+.Services .Cards .inner1 {
+  background-color: oklch(93.2% 0.032 255.585);
+  border: 1px solid oklch(88.2% 0.059 254.128);
+  text-align: center;
+  padding: 32px;
+  border-radius: 15px;
+}
+.Services .Cards .inner1 h3 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: oklch(21% 0.034 264.665);
+}
+.Services .Cards .inner1 p {
+  font-size: 14px;
+  font-weight: 400;
+  color: oklch(0.45 0.03 255.71);
+}
+.Services .Cards .inner1 .icon-circle1 {
+  width: 64px;
+  height: 64px;
+  background-color: oklch(54.6% 0.245 262.881);
+  border-radius: 14px;
+  margin: 0 auto 24px;
+  position: relative;
+}
+.Services .Cards .inner1 .icon-circle1 .icon-circle-inside {
+  width: 32px;
+  height: 32px;
+  background-color: white;
+  border-radius: 7px;
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+.Services .Cards .inner2 {
+  background-color: oklch(95% 0.052 163.051);
+  border: 1px solid oklch(90.5% 0.093 164.15);
+  text-align: center;
+  padding: 32px;
+  border-radius: 15px;
+}
+.Services .Cards .inner2 h3 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: oklch(21% 0.034 264.665);
+}
+.Services .Cards .inner2 p {
+  font-size: 14px;
+  font-weight: 400;
+  color: oklch(0.45 0.03 255.71);
+}
+.Services .Cards .inner2 .icon-circle2 {
+  width: 64px;
+  height: 64px;
+  background-color: oklch(59.6% 0.145 163.225);
+  border-radius: 14px;
+  margin: 0 auto 24px;
+  position: relative;
+}
+.Services .Cards .inner2 .icon-circle2 .icon-circle-inside {
+  width: 32px;
+  height: 32px;
+  background-color: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+.Services .Cards .inner3 {
+  background-color: oklch(94.6% 0.033 307.174);
+  border: 1px solid oklch(90.2% 0.063 306.703);
+  text-align: center;
+  padding: 32px;
+  border-radius: 15px;
+}
+.Services .Cards .inner3 h3 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: oklch(21% 0.034 264.665);
+}
+.Services .Cards .inner3 p {
+  font-size: 14px;
+  font-weight: 400;
+  padding-bottom: 17px;
+  color: oklch(0.45 0.03 255.71);
+}
+.Services .Cards .inner3 .icon-circle3 {
+  width: 64px;
+  height: 64px;
+  background-color: oklch(55.8% 0.288 302.321);
+  border-radius: 14px;
+  margin: 0 auto 24px;
+  position: relative;
+}
+.Services .Cards .inner3 .icon-circle3 .icon-circle-inside {
+  width: 32px;
+  height: 32px;
+  background-color: white;
+  border-radius: 4px;
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+.Services {
+  margin-bottom: 80px;
+}
+.More .Section-Image {
+  width: 50%;
+  float: left;
+  padding: 0 20px;
+}
+.More .Section-Image img {
+  width: 100%;
+  border-radius: 20px;
+}
+.More .More_Caption {
+  width: 50%;
+  float: left;
+  padding: 0 30px 80px;
+}
+.More .More_Caption h3 {
+  font-size: 30px;
+  margin: 0 0 24px;
+}
+
+.More .More_Caption .More-section .section {
+  border-left: 4px solid oklch(21% 0.034 264.665);
+  padding-left: 24px;
+  margin-bottom: 24px;
+}
+.More .More_Caption .More-section h4 {
+  font-size: 20px;
+  font-weight: 500;
+  color: oklch(21% 0.034 264.665);
+  margin-bottom: 8px;
+}
+.More .More_Caption .More-section p {
+  font-size: 16px;
+  color: oklch(0.45 0.03 255.71);
+}
+
+.Members {
+  background-color: oklch(98.5% 0.002 247.839);
+  padding: 80px 0 80px;
+}
+.Members .heading {
+  text-align: center;
+  padding: 64px;
+}
+.Members .heading h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: oklch(21% 0.034 264.665);
+}
+.Members .heading p {
+  font-size: 20px;
+  line-height: 1.5;
+  color: oklch(0.45 0.03 255.71);
+}
+.Opinions .User-Card {
+  width: 33.33%;
+  float: left;
+  padding: 0 20px;
+  margin-bottom: 32px;
+}
+.Opinions .User-Card .inner1 {
+  background-color: oklch(97% 0.014 254.604);
+  border: 1px solid oklch(88.2% 0.059 254.128);
+  border-radius: 16px;
+  padding: 32px;
+}
+.Opinions .inner1 .user .user-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  float: left;
+  margin-left: 1px;
+}
+.Opinions .inner1 .user .user-image img {
+  width: 100%;
+  border-radius: 50%;
+}
+.Opinions .inner1 .user .user-info {
+  float: left;
+  padding-top: 8px;
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+.Opinions .User-Card .inner1 .user .user-info h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: oklch(21% 0.034 264.665);
+}
+.Opinions .User-Card .inner1 .user .user-info p {
+  font-size: 16px;
+  color: oklch(0.45 0.03 255.71);
+}
+.Opinions .User-Card .inner1 p {
+  color: oklch(0.45 0.03 255.71);
+}
+.Opinions .User-Card .inner2 {
+  background-color: oklch(97.9% 0.021 166.113);
+  border: 1px solid oklch(90.5% 0.093 164.15);
+  border-radius: 16px;
+  padding: 32px;
+}
+.Opinions .inner2 .user .user-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  float: left;
+  margin-left: 1px;
+}
+.Opinions .inner2 .user .user-image img {
+  width: 100%;
+  border-radius: 50%;
+}
+.Opinions .inner2 .user .user-info {
+  float: left;
+  padding-top: 8px;
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+.Opinions .User-Card .inner2 .user .user-info h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: oklch(21% 0.034 264.665);
+}
+.Opinions .User-Card .inner2 .user .user-info p {
+  font-size: 16px;
+  color: oklch(0.45 0.03 255.71);
+}
+.Opinions .User-Card .inner2 p {
+  color: oklch(0.45 0.03 255.71);
+}
+.Opinions .User-Card .inner3 {
+  background-color: oklch(97.7% 0.014 308.299);
+  border: 1px solid oklch(90.2% 0.063 306.703);
+  border-radius: 16px;
+  padding: 32px;
+}
+.Opinions .inner3 .user .user-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  float: left;
+  margin-left: 1px;
+}
+.Opinions .inner3 .user .user-image img {
+  width: 100%;
+  border-radius: 50%;
+}
+.Opinions .inner3 .user .user-info {
+  float: left;
+  padding-top: 8px;
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+.Opinions .User-Card .inner3 .user .user-info h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: oklch(21% 0.034 264.665);
+}
+.Opinions .User-Card .inner3 .user .user-info p {
+  font-size: 16px;
+  color: oklch(0.45 0.03 255.71);
+}
+.Opinions .User-Card .inner3 p {
+  color: oklch(0.45 0.03 255.71);
+}
+.state-section {
+  border: 1px solid oklch(92.9% 0.013 255.508);
+  background-color: oklch(98.415% 0.00352 248.585);
+  margin: 40px auto;
+  width: 90%;
+  border-radius: 20px;
+  padding: 48px 0;
+}
+.state-section .state-test {
+  width: 25%;
+  float: left;
+  text-align: center;
+}
+.state-section .state-test h3 {
+  font-size: 36px;
+  font-weight: 700;
+  color: oklch(21% 0.034 264.665);
+  margin-bottom: 8px;
+}
+.state-section .state-test p {
+  font-size: 16px;
+  color: oklch(0.45 0.03 255.71);
+}
+.sub .heading {
+  text-align: center;
+  padding-bottom: 64px;
+}
+.sub .heading h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: oklch(21% 0.034 264.665);
+}
+.sub .heading p {
+  font-size: 20px;
+  line-height: 1.5;
+  color: oklch(0.45 0.03 255.71);
+  margin: 0 192px;
+}
+.sub {
+  padding: 80px 0;
+}
+.sub form .Container {
+  background-color: rgb(243, 243, 243);
+  border-radius: 20px;
+  padding: 48px;
+  width: 60%;
+}
+.sub .form-names {
+  width: 48%;
+  float: left;
+  margin-bottom: 24px;
+}
+.sub .form-names label {
+  font-size: 15px;
+  font-weight: 600;
+  color: oklch(21% 0.034 264.665);
+  margin-bottom: 8px;
+}
+.sub .form-inputs label {
+  font-size: 15px;
+  font-weight: 600;
+  color: oklch(21% 0.034 264.665);
+  margin-bottom: 8px;
+}
+.sub .form-names input {
+  width: 100%;
+  padding: 16px;
+  font-size: 15px;
+  border: 1px solid oklch(87% 0.01 255.71);
+  border-radius: 10px;
+  background-color: transparent;
+  color: oklch(0.45 0.03 255.71);
+}
+.sub .form-inputs input {
+  width: 100%;
+  padding: 16px;
+  font-size: 15px;
+  border: 1px solid oklch(87% 0.01 255.71);
+  border-radius: 10px;
+  background-color: transparent;
+  color: oklch(0.45 0.03 255.71);
+}
+.sub .form-inputs select {
+  width: 100%;
+  padding: 16px;
+  font-size: 15px;
+  border: 1px solid oklch(87% 0.01 255.71);
+  border-radius: 10px;
+  background-color: transparent;
+  color: oklch(21% 0.034 264.665);
+}
+.sub .form-inputs textarea {
+  width: 100%;
+  padding: 16px;
+  font-size: 15px;
+  border: 1px solid oklch(87% 0.01 255.71);
+  border-radius: 10px;
+  background-color: transparent;
+  color: oklch(0.45 0.03 255.71);
+}
+.sub form button {
+  width: 100%;
+  padding: 18px;
+  background-color: oklch(21% 0.034 264.665);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.sub form .policy {
+  text-align: center;
+  font-size: 13px;
+  color: oklch(0.45 0.03 255.71);
+  margin-top: 16px;
+}
+.footer {
+  background-color: oklch(21% 0.034 264.665);
+  padding: 60px 0 80px;
+  color: white;
+}
+.footer .column {
+  width: 33.33%;
+  float: left;
+  padding: 0 20px;
+}
+.footer .column .inner1 h3 {
+  font-size: 30px;
+  margin-bottom: 16px;
+}
+.footer .column .inner1 p {
+  font-size: 18px;
+  margin-bottom: 24px;
+  color: oklch(70.7% 0.022 261.325);
+}
+.footer .column .inner1 ul {
+  list-style: none;
+  text-decoration: none;
+  color: oklch(70.7% 0.022 261.325);
+  padding: 0;
+}
+.footer .column .inner1 ul li {
+  float: left;
+  margin-right: 16px;
+}
+.footer .column .inner1 ul li a {
+  text-decoration: none;
+  color: oklch(70.7% 0.022 261.325);
+}
+.footer .column .inner2 {
+  margin-left: 50px;
+}
+.footer .column .inner2 h4 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+.footer .column .inner2 p {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: oklch(70.7% 0.022 261.325);
+}
+.footer .column .inner2 ul {
+  list-style: none;
+  text-decoration: none;
+  color: oklch(70.7% 0.022 261.325);
+  padding: 0;
+}
+.footer .column .inner2 ul li {
+  margin-bottom: 12px;
+}
+.footer .column .inner2 ul li a {
+  color: oklch(70.7% 0.022 261.325);
+  text-decoration: none;
+}
+.footer .column .inner3 h4 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+.footer .column .inner3 .address {
+  margin-bottom: 12px;
+}
+.footer .column .inner3 .address h5 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+.footer .column .inner3 .address p {
+  font-size: 16px;
+  color: oklch(70.7% 0.022 261.325);
+}
+.footer .column .inner3 .phone {
+  margin-bottom: 12px;
+}
+.footer .column .inner3 .phone h5 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+.footer .column .inner3 .phone a {
+  color: oklch(70.7% 0.022 261.325);
+  font-size: 16px;
+  text-decoration: none;
+}
+.footer .column .inner3 .hours {
+  margin-bottom: 12px;
+}
+.footer .column .inner3 .hours h5 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+.footer .column .inner3 .hours p {
+  font-size: 16px;
+  color: oklch(70.7% 0.022 261.325);
+}
+.footer .line .line-btn {
+  background-color: oklch(0.45 0.03 255.71);
+  height: 1px;
+  width: 100%;
+  margin: auto;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.footer .footer-bot p {
+  color: oklch(0.45 0.03 255.71);
+  padding: 0;
+  margin-top: 4px;
+  float: left;
+  font-size: 14px;
+}
+.footer .footer-bot .nav-links {
+  float: right;
+}
+.footer .footer-bot .nav-links ul {
+  list-style: none;
+  text-decoration: none;
+  color: oklch(0.45 0.03 255.71);
+  padding: 0;
+  margin: 0;
+}
+.footer .footer-bot .nav-links ul li {
+  margin-left: 24px;
+  float: left;
+}
+.footer .footer-bot .nav-links ul li a {
+  color: oklch(0.45 0.03 255.71);
+  font-size: 14px;
+  text-decoration: none;
+}
